@@ -1,0 +1,239 @@
+/* GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+body {
+  background: #fff;
+  color: #222;
+}
+
+/* NAVIGATION */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 10%;
+  background: #0f766e;
+}
+.nav .logo {
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+}
+.nav nav a {
+  color: white;
+  margin-left: 18px;
+  text-decoration: none;
+  font-size: 14px;
+}
+.nav nav a:hover {
+  opacity: 0.8;
+}
+
+/* HERO */
+.hero {
+  padding: 40px 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.hero img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top;
+  border: 3px solid #0f766e;
+}
+
+.hero-text h1 {
+  font-size: 28px;
+}
+.subtitle {
+  color: #555;
+  margin: 6px 0;
+  font-size: 15px;
+}
+.btn {
+  background: #0f766e;
+  color: white;
+  text-decoration: none;
+  padding: 8px 20px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+/* ABOUT */
+.about {
+  padding: 35px 10%;
+  text-align: center;
+}
+.about h2 {
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+/* SKILLS */
+.skills-section {
+  text-align: center;
+  padding: 40px 10%;
+}
+
+.skills-section h2 {
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.skill-card {
+  background: #ffffff;
+  padding: 14px;
+  border-radius: 10px;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  background: #e6f7f3;
+}
+
+.skill-levels {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-levels span {
+  background: #e9f8f4;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  color: #00796b;
+}
+
+.learning-section {
+  padding: 25px 10%;
+}
+
+.learning-section h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.learning-section ul {
+  padding-left: 20px;
+  line-height: 1.8;
+}
+
+.open-tag {
+  margin-top: 10px;
+  font-weight: 500;
+  color: #2e7d32;
+}
+
+
+/* EDUCATION */
+.education {
+  padding: 35px 10%;
+  text-align: center;
+}
+.edu-content p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+.edu-line {
+  border-top: 1px solid #ddd;
+  margin: 12px 0;
+}
+
+/* CONTACT */
+.contact {
+  padding: 30px 10%;
+  text-align: center;
+}
+.contact a {
+  color: #0f766e;
+  text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+  background: #0f766e;
+  text-align: center;
+  padding: 10px;
+  color: white;
+  font-size: 12px;
+}
+/* WHY SECTION */
+.why {
+  padding: 25px 10%;
+  text-align: center;
+}
+
+.why p {
+  font-size: 14px;
+  color: #444;
+}
+
+/* LEARNING */
+.learning ul {
+  list-style: none;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.learning li {
+  margin: 6px 0;
+}
+
+.open {
+  margin-top: 12px;
+  font-weight: 500;
+  color: #0f766e;
+}
+
+/* SKILL PROGRESS */
+.progress {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.progress span {
+  background: #e6f4f1;
+  color: #0f766e;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero-content {
+    flex-direction: column;
+  }
+  .hero img {
+    width: 120px;
+    height: 120px;
+  }
+}
